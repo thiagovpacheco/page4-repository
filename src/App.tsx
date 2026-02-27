@@ -6,6 +6,7 @@ import { GradientBackground } from '@/src/components/ui/dark-gradient-background
 import { UniqueAccordion } from '@/src/components/ui/interactive-accordion';
 import Casestudies from '@/src/components/ui/case-studies';
 import { CTA } from '@/src/components/ui/call-to-action';
+import { Footer } from '@/src/components/ui/footer';
 
 export default function App() {
   return (
@@ -132,6 +133,9 @@ export default function App() {
 
       {/* Call To Action Section */}
       <CTA />
+
+      {/* Footer Section */}
+      <Footer />
 
     </div>
   );
